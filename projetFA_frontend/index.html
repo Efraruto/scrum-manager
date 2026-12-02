@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Scrum Manager - Édition Premium</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Scrum Manager</h1>
+            <div id="user-info" class="hidden">
+                <span id="role-badge">Rôle</span>
+                <button onclick="logout()" class="btn-secondary">Déconnexion</button>
+            </div>
+        </header>
+
+        <div id="auth-section">
+            <div class="tabs">
+                <button class="tab-active" onclick="showAuth('login')">Connexion</button>
+                <button onclick="showAuth('register')">Inscription</button>
+            </div>
+
+            <div id="form-login">
+                <i class="fa fa-envelope"></i>
+                <input type="email" id="login-email" placeholder="Email (ex: po@test.com)">
+                <i class="fa fa-lock"></i>
+                <input type="password" id="login-pass" placeholder="Mot de passe">
+                <button onclick="login()" class="btn-primary">Se connecter</button>
+            </div>
+
+           <div id="form-register" class="hidden">
+                <input type="email" id="reg-email" placeholder="Email">
+                <input type="password" id="reg-pass" placeholder="Mot de passe">
+                <select id="reg-role">
+                    <option value="PRODUCT_OWNER">Product Owner</option>
+                    <option value="SCRUM_MASTER">Scrum Master</option>
+                    <option value="DEVELOPPEUR">Développeur</option>
+                </select>
+                <button onclick="register()" class="btn-primary">S'inscrire</button>
+            </div>
+            <p id="error-msg" class="error"></p>
+        </div>
+
+        <div id="dashboard-section" class="hidden">
+            <div id="global-stats"></div>
+            <nav class="main-nav" id="main-nav"></nav>
+            <div id="content-area">
+                <p>Bienvenue. Sélectionnez un onglet ci-dessus.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="core/api.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="pages/auth.js"></script>
+    <script src="pages/dashboard.js"></script>
+    <script src="pages/backlogs.js"></script>
+    <script src="pages/epics.js"></script>
+    <script src="pages/sprints.js"></script>
+    <script src="pages/tasks.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

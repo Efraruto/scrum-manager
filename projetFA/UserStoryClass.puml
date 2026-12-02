@@ -1,0 +1,13 @@
+@startuml
+class com.example.demo.entites.UserStory {
+- Long id
+- String titre
+- String description
+- String priorite
+- String statut
+- ProductBacklog productBacklog
+- Epic epic
+- SprintBacklog sprintBacklog
+}
+
+@enduml

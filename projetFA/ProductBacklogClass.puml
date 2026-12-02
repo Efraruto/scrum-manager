@@ -1,0 +1,9 @@
+@startuml
+class ProductBacklog {
+- Long id
+- String nom
+- List<Epic> epics
+- List<UserStory> userStories
+}
+
+@enduml

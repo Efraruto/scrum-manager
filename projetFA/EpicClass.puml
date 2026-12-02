@@ -1,0 +1,26 @@
+@startuml
+class Epic {
+- Long id
+- String Titre
+- String description
+- List<UserStory> userStories
+- ProductBacklog productBacklog
+}
+
+class ProductBacklog {
+- Long id
+- String nom
+- List<Epic> epics
+- List<UserStory> userStories
+}
+class UserStory {
+- Long id
+- String titre
+- String description
+- String priorite
+- String statut
+- ProductBacklog productBacklog
+- Epic epic
+- SprintBacklog sprintBacklog
+}
+@enduml
